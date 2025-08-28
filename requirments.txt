@@ -1,0 +1,7 @@
+# Backend
+pdfplumber
+pandas
+openpyxl
+
+# Frontend
+streamlit
